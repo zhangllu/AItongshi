@@ -1,0 +1,5 @@
+{
+  "name": "AI Identity Lab (AI 鉴定实验室)",
+  "description": "An educational card-sorting game where students analyze items and categorize them as 'AI' or 'Automation' with immediate feedback.",
+  "requestFramePermissions": []
+}
